@@ -5,7 +5,7 @@ Final-year CSE student at Gono Bishwabidyalay (Dhaka, Bangladesh), CGPA 3.70 / 4
 **ICPC Asia Dhaka Regional Contest 2025: Honorable Mention**
 
 ## What I'm working on
-- **Final-year team project (4 members):** explainable AI for early detection of Retinopathy of Prematurity (ROP) from retinal images, using an ensemble of MobileNetV2 and EfficientNet-B0 with calibration checks and visual explanations. Supervised by Dr. Tania Akter. The code is private for now.
+- **Final-year team project :** explainable AI for early detection of Retinopathy of Prematurity (ROP) from retinal images, using an ensemble of MobileNetV2 and EfficientNet-B0 with calibration checks and visual explanations. Supervised by Dr. Tania Akter. The code is private for now.
 
 ## Featured projects
 | Project | What it is |
