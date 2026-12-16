@@ -1,6 +1,6 @@
 # Hi, I'm Md Muyen Hasan Parvez
 
-Final-year CSE student at Gono Bishwabidyalay (Dhaka, Bangladesh), CGPA 3.701 / 4.00. I'm building a career in data and machine learning, with a focus on explainable AI for medical imaging, and I enjoy competitive programming.
+Final-year CSE student at Gono Bishwabidyalay (Dhaka, Bangladesh), CGPA 3.70 / 4.00. I'm building a career in data and machine learning, with a focus on explainable AI for medical imaging, and I enjoy competitive programming.
 
 **ICPC Asia Dhaka Regional Contest 2025: Honorable Mention**
 
