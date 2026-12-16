@@ -5,7 +5,13 @@ Final-year CSE student at Gono Bishwabidyalay (Dhaka, Bangladesh), CGPA 3.70 / 4
 **ICPC Asia Dhaka Regional Contest 2025: Honorable Mention**
 
 ## What I'm working on
-- **Final-year team project :** explainable AI for early detection of Retinopathy of Prematurity (ROP) from retinal images, using an ensemble of MobileNetV2 and EfficientNet-B0 with calibration checks and visual explanations. Supervised by Dr. Tania Akter. The code is private for now.
+- **Final-year team project, supervised by Dr. Tania Akter:** calibrated, explainable AI for infant Retinopathy of Prematurity (ROP) screening. The code is private until the research is published.
+  - Trained and ensembled MobileNetV2 and EfficientNet-B0 on the public RIDIRP dataset (6,004 retinal images from 188 infants)
+  - Used infant-level 5-fold cross-validation, found a train/test split problem before training, and showed how a random image-level split inflates scores through data leakage
+  - Applied temperature scaling and measured Expected Calibration Error to check that the model's confidence can be trusted
+  - Scored Grad-CAM heatmaps against expert-drawn anatomical masks (HVDROPDB) to test whether the explanations point at the right structures
+  - Tested whether images add anything beyond birth data (gestational age and birth weight), and reported the result honestly with confidence intervals
+  - Only 18 infants have active ROP in the data, so results are reported as exploratory with wide uncertainty
 
 ## Featured projects
 | Project | What it is |
