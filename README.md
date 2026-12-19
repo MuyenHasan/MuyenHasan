@@ -24,7 +24,7 @@ Final-year CSE student at Gono Bishwabidyalay (Dhaka, Bangladesh), CGPA 3.70 / 4
 ## Skills
 - **Data and machine learning:** Python, scikit-learn, pandas, NumPy, matplotlib, seaborn, Google Colab, Jupyter
 - **Web:** HTML, CSS, JavaScript, Git and GitHub, GitHub Pages
-- **Programming Language:** C, C++, JavaScript, 
+- **Programming Language:** C, C++, JavaScript, Python 
 - **Problem solving:** Codeforces handle `Muyen_Hasan`
 
 ## Contact
